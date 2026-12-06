@@ -13,9 +13,9 @@ import jakarta.persistence.Id;
 import jakarta.persistence.PrePersist;
 import jakarta.persistence.PreUpdate;
 
-@Entity 
+@Entity
 public class Equipment {
-  @Id 
+  @Id
   @GeneratedValue(strategy = GenerationType.AUTO)
   private Long id;
 
